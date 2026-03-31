@@ -1,0 +1,20 @@
+{
+  "name": "wallet-watcher-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to watch wallet transactions",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon src/bot.js"
+  },
+  "keywords": ["crypto", "wallet", "telegram", "bot", "ethereum"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
